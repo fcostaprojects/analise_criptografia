@@ -13,7 +13,25 @@ python ./remove_criptografia
 
 
 # Sugestões de segurança
-O objetivo é ampliar a proteção dos arquivos contra a criptografia por ransoware em ambiente Linux
+O objetivo é ampliar a proteção dos arquivos contra a criptografia por ransoware.
+
+### Usar antivírus
+Manter o antivírus atualizado e ativar os recursos avançados de detecção por comportamento.
+
+### Uso de firewall padrão
+Liberar apenas as portas que precisam de comunicação
+
+### Uso de firewall de segunda geração
+O NGFW é um tipo de firewall que analisa o trafego da rede, identifica os serviços e consegue identificar pacotes de dados com conteúdo malicioso
+
+### Uso de software IPS 
+Software que monitora e identifica tentativas de exploração de vulnerabilidades
+
+### Treinamento da equipe
+Esclarecer com exemplos práticos para a equipe as formas de se proteger de ataques via engenharia social que podem evoluir para a instalação de um ransoware
+
+
+## Outros exemplos práticos de proteção de arquivos e diretórios em ambiente Linux
 
 
 ### Imutabilidade e permissões sobre arquivos 
