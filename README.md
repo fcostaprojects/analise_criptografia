@@ -1,4 +1,4 @@
-# Estudo de criptografia de dados e sua proteção
+# Estudo sobre criptografia de dados e sugestões de proteção
 Este projeto de estudo tem o objetivo de demonstrar um exemplo de código de um ransoware. Deve ser testado em ambiente controlado, como uma máquina virtual.
 
 
