@@ -72,7 +72,7 @@ sudo nano /etc/audit/rules.d/audit.rules
 
 sudo nano /etc/audit/rules.d/audit.rules
 
--a always,exit -F arch=b64 -S execve -F cwd=/home/usuario/Documents/dados_importantes -k comandos_dados_importantes
+-a always,exit -F arch=b32 -S execve -F cwd=/home/usuario/Documents/dados_importantes -k comandos_dados_importantes
 
 * Recarregaar as regras
 
