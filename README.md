@@ -1,22 +1,24 @@
 # Estudo de criptografia de dados e sua proteção
+Este projeto de estudo tem o objetivo de demonstrar um exemplo de código de um ransoware. Deve ser testado em ambiente controlado, como uma máquina virtual.
 
 
-# Para criptografar os dados
+### Para criptografar os dados
 
 python ./start_criptografia
 
-# Para descriptografar os dados
+### Para descriptografar os dados
 
 python ./remove_criptografia
 
 
 
-# Sugestões de segurança com objetivo de ampliar a proteção dos arquivos contra a criptografia por ransoware em ambiente Linux
+# Sugestões de segurança
+O objetivo é ampliar a proteção dos arquivos contra a criptografia por ransoware em ambiente Linux
 
 
-## Imutabilidade e permissões estritas (Prevenção direta)
+### Imutabilidade e permissões sobre arquivos 
 
-Permite controlar como um arquivo pode ter seu conteudo alterado, ideal para arquivos de configuração
+Permite controlar como um arquivo pode ter seu conteudo alterado, ideal para arquivos de configuração.
 Impede que qualquer usuário — inclusive o root — altere, renomeie, apague ou criptografe os arquivos até que a trava seja removida manualmente
 
 * Imutável: impede alterações, exclusão e renomeação.
@@ -44,7 +46,7 @@ sudo chattr -a arquivo.txt
 
 
 
-## Monitoramento de acesso a diretórios de dados importantes 
+### Monitoramento de acesso a diretórios de dados importantes 
 
 Utilizar a ferramenta auditd para monitorar o acesso, alteração e exclusão de diretórios e arquivos
 
