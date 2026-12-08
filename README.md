@@ -36,7 +36,7 @@ Esclarecer com exemplos práticos para a equipe as formas de se proteger de ataq
 
 ### Imutabilidade e permissões sobre arquivos 
 
-Permite controlar como um arquivo pode ter seu conteudo alterado, ideal para arquivos de configuração.
+Permite controlar como um arquivo pode ter seu conteúdo alterado, ideal para arquivos de configuração.
 Impede que qualquer usuário — inclusive o root — altere, renomeie, apague ou criptografe os arquivos até que a trava seja removida manualmente
 
 * Imutável: impede alterações, exclusão e renomeação.
@@ -86,7 +86,7 @@ sudo nano /etc/audit/rules.d/audit.rules
 
 -a always,exit -F arch=b32 -F dir=/home/usuario/Documents/dados_importantes -F perm=rwxa -F auid>=1000 -F auid!=unset -k acesso_dados_importantes
 
-* Adicionar a regra que monitora os comandos executados no diretorio de dados
+* Adicionar a regra que monitora os comandos executados no diretório de dados
 
 sudo nano /etc/audit/rules.d/audit.rules
 
