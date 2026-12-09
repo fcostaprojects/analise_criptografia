@@ -1,4 +1,4 @@
-# Estudo sobre criptografia de dados e sugestões de proteção
+# Estudo sobre criptografia de dados e medidas de proteção
 Este projeto de estudo tem o objetivo de demonstrar um exemplo de código de um ransoware. Deve ser testado em ambiente controlado, como uma máquina virtual.
 
 
@@ -12,7 +12,7 @@ python ./remove_criptografia
 
 
 
-# Sugestões de segurança
+# Medidas de proteção
 O objetivo é ampliar a proteção dos arquivos contra a criptografia por ransoware.
 
 ### Usar antivírus
