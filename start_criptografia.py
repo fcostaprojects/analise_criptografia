@@ -23,13 +23,14 @@ def criptografar_arquivo(arquivo, chave):
         file.write(dados_encriptados)
         
         
-# 4 encontrar arquivos para criptografar
+# 4 encontrar arquivos para descriptografar
 def encontrar_arquivos_diretorio(diretorio):
     lista = []
     for raiz, _, arquivos in os.walk(diretorio):
         for nome in arquivos:
             caminho = os.path.join(raiz, nome)
-            if nome != "analyse.py" and not nome.endswith(".key"):
+            if not nome.endswith(".key"):
+                print(nome)
                 lista.append(caminho) 
     return lista   
 

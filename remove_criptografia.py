@@ -19,7 +19,7 @@ def encontrar_arquivos(diretorio):
     for raiz, _, arquivos in os.walk(diretorio):
         for nome in arquivos:
             caminho = os.path.join(raiz, nome)
-            if nome != "analyse.py" and not nome.endswith(".key"):
+            if not nome.endswith(".key"):
                 lista.append(caminho) 
     return lista   
 
